@@ -1,0 +1,45 @@
+{'input_type': 'random', 'n': 1000, 'algorithm': 'basic', 'seconds': 0.0007608639998579747, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 1000, 'algorithm': 'improved', 'seconds': 0.0012259839995749644, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 2000, 'algorithm': 'basic', 'seconds': 0.0017626819999350118, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 2000, 'algorithm': 'improved', 'seconds': 0.0027832159998979478, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 4000, 'algorithm': 'basic', 'seconds': 0.0036824990002060076, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 4000, 'algorithm': 'improved', 'seconds': 0.0057782110002335685, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 8000, 'algorithm': 'basic', 'seconds': 0.009382151999943744, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 8000, 'algorithm': 'improved', 'seconds': 0.013769902000149159, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 16000, 'algorithm': 'basic', 'seconds': 0.017926415000147244, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 16000, 'algorithm': 'improved', 'seconds': 0.026816847000191046, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 32000, 'algorithm': 'basic', 'seconds': 0.03699413499998627, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 32000, 'algorithm': 'improved', 'seconds': 0.05990565800038894, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 64000, 'algorithm': 'basic', 'seconds': 0.08527754600027038, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'random', 'n': 64000, 'algorithm': 'improved', 'seconds': 0.1247319270000844, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'sorted', 'n': 1000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'sorted', 'n': 1000, 'algorithm': 'improved', 'seconds': 0.0009823169998526282, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'sorted', 'n': 2000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'sorted', 'n': 2000, 'algorithm': 'improved', 'seconds': 0.0020739390001836, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'sorted', 'n': 4000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'sorted', 'n': 4000, 'algorithm': 'improved', 'seconds': 0.005253492000065307, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'sorted', 'n': 8000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'sorted', 'n': 8000, 'algorithm': 'improved', 'seconds': 0.01102883900011875, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'sorted', 'n': 16000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'sorted', 'n': 16000, 'algorithm': 'improved', 'seconds': 0.026985034000063024, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'sorted', 'n': 32000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'sorted', 'n': 32000, 'algorithm': 'improved', 'seconds': 0.053968866000104754, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'sorted', 'n': 64000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'sorted', 'n': 64000, 'algorithm': 'improved', 'seconds': 0.11563699899988933, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 1000, 'algorithm': 'basic', 'seconds': 0.003507247000015923, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 1000, 'algorithm': 'improved', 'seconds': 0.0002492050002729229, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 2000, 'algorithm': 'basic', 'seconds': 0.014612916000260157, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 2000, 'algorithm': 'improved', 'seconds': 0.0006055310000192549, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 4000, 'algorithm': 'basic', 'seconds': 0.05918562599981669, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 4000, 'algorithm': 'improved', 'seconds': 0.001250761000392231, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 8000, 'algorithm': 'basic', 'seconds': 0.26106522400004906, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 8000, 'algorithm': 'improved', 'seconds': 0.0019180259996574023, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 16000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'duplicates', 'n': 16000, 'algorithm': 'improved', 'seconds': 0.00449241800015443, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 32000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'duplicates', 'n': 32000, 'algorithm': 'improved', 'seconds': 0.008250552999925276, 'status': 'ok', 'completed_runs': 5}
+{'input_type': 'duplicates', 'n': 64000, 'algorithm': 'basic', 'seconds': None, 'status': 'RecursionError', 'completed_runs': 0}
+{'input_type': 'duplicates', 'n': 64000, 'algorithm': 'improved', 'seconds': 0.016382328999952733, 'status': 'ok', 'completed_runs': 5}
+Best measured cutoff: 16
+Cutoff results: [{'cutoff': 1, 'median_seconds': 0.23936884599970654, 'samples_seconds': [0.234820543999831, 0.22490898500018375, 0.23936884599970654, 0.23486158700006854, 0.2467680710001332, 0.2673582649999844, 0.24590331299987156]}, {'cutoff': 4, 'median_seconds': 0.21641263499986962, 'samples_seconds': [0.21641263499986962, 0.21103246400025455, 0.24567166599990742, 0.21511935799981075, 0.2225753679999798, 0.23958513399975345, 0.21226404400022147]}, {'cutoff': 8, 'median_seconds': 0.21962774700023147, 'samples_seconds': [0.22409870699993917, 0.1983950349999759, 0.21962774700023147, 0.22252010499960306, 0.22471895399985442, 0.203834877999725, 0.20067310900003577]}, {'cutoff': 16, 'median_seconds': 0.2134377290003613, 'samples_seconds': [0.2144624819998171, 0.1958026450001853, 0.21647644200038485, 0.2245960609998292, 0.2134377290003613, 0.20172696300005555, 0.19446846600021672]}, {'cutoff': 32, 'median_seconds': 0.21860872899969763, 'samples_seconds': [0.20568076300014582, 0.21860872899969763, 0.2512398000003486, 0.22046308999961184, 0.23164327299991783, 0.2116297500001565, 0.19054607599991868]}, {'cutoff': 64, 'median_seconds': 0.22993027800021082, 'samples_seconds': [0.22901350899974204, 0.2052774770004362, 0.22993027800021082, 0.26220225699989896, 0.24450134099970455, 0.23363572199968985, 0.20919442600006732]}]
+Fresh comparison: [{'algorithm': 'improved', 'median_seconds': 0.1964004129999921, 'samples_seconds': [0.18123080400027902, 0.19079781500022364, 0.2059386389996689, 0.20682973900011348, 0.20085167699971862, 0.1962669710001137, 0.1964004129999921]}, {'algorithm': 'sorted', 'median_seconds': 0.014294841000264569, 'samples_seconds': [0.013767860000371002, 0.014294841000264569, 0.015487285999824962, 0.014170035000006465, 0.027178942000318784, 0.014196443999935582, 0.018008148000262736]}]
