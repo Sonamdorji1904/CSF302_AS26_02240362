@@ -1,0 +1,7 @@
+Algorithms are step by step procedures for solving problems. A greedy algorithm
+makes the choice that looks best at the moment, hoping that a series of locally
+best choices leads to a globally best answer. Huffman coding is a classic greedy
+algorithm: it repeatedly merges the two least frequent symbols, so that common
+characters get short codes and rare characters get long codes. The result is a
+prefix code, which means no code is the start of another, so the bit string can
+be decoded without any separators between the codes.
