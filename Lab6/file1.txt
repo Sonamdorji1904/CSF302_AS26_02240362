@@ -1,0 +1,6 @@
+Dynamic programming
+breaks a problem
+into overlapping subproblems
+and solves each once.
+Results are stored
+in a table.
